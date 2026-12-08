@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Tool caches
+.pytest_cache/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+
+# Runtime output
+alerts_sent.json
