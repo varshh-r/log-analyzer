@@ -1,0 +1,314 @@
+2026-12-07 10:00:00 [INFO] api-gw-01 request completed in 51 ms
+2026-12-07 10:00:06 [INFO] web-01 health check ok
+2026-12-07 10:00:10 [WARN] web-01 memory usage at 23%
+2026-12-07 10:00:15 [INFO] web-02 health check ok
+2026-12-07 10:00:24 [INFO] web-02 request completed in 89 ms
+2026-12-07 10:00:28 [INFO] db-prod-01 health check ok
+2026-12-07 10:00:32 [INFO] web-02 request completed in 74 ms
+2026-12-07 10:00:37 [DEBUG] web-02 cache hit ratio 47%
+2026-12-07 10:00:42 [INFO] web-01 request completed in 68 ms
+2026-12-07 10:00:45 [DEBUG] api-gw-01 cache hit ratio 53%
+this line is garbage
+2026-12-07 10:00:50 [WARN] web-01 memory usage at 68%
+2026-12-07 10:00:55 [DEBUG] api-gw-01 cache hit ratio 93%
+2026-12-07 10:01:01 [INFO] web-01 request completed in 49 ms
+2026-12-07 10:01:07 [INFO] web-02 request completed in 32 ms
+2026-12-07 10:01:13 [DEBUG] db-prod-01 cache hit ratio 66%
+2026-12-07 10:01:16 [DEBUG] api-gw-01 cache hit ratio 46%
+2026-12-07 10:01:22 [INFO] web-02 request completed in 88 ms
+2026-12-07 10:01:26 [INFO] db-prod-01 health check ok
+2026-12-07 10:01:32 [INFO] api-gw-01 health check ok
+2026-12-07 10:01:36 [INFO] api-gw-01 request completed in 71 ms
+2026-12-07 10:01:42 [INFO] web-02 request completed in 92 ms
+2026-12-07 10:01:47 [INFO] db-prod-01 health check ok
+2026-12-07 10:01:53 [INFO] api-gw-01 health check ok
+2026-12-07 10:01:56 [DEBUG] db-prod-01 cache hit ratio 94%
+2026-12-07 10:02:03 [DEBUG] web-02 cache hit ratio 37%
+2026-12-07 10:02:09 [WARN] web-01 memory usage at 26%
+2026-12-07 10:02:10 [INFO] web-02 health check ok
+2026-12-07 10:02:19 [INFO] db-prod-01 request completed in 68 ms
+2026-12-07 10:02:24 [WARN] api-gw-01 memory usage at 90%
+2026-12-07 10:02:25 [INFO] api-gw-01 request completed in 63 ms
+2026-12-07 10:02:30 [DEBUG] db-prod-01 cache hit ratio 40%
+2026-12-07 10:02:38 [INFO] api-gw-01 request completed in 84 ms
+2026-12-07 10:02:41 [INFO] api-gw-01 request completed in 84 ms
+2026-12-07 10:02:49 [INFO] web-02 health check ok
+2026-12-07 10:02:51 [INFO] api-gw-01 request completed in 82 ms
+2026-12-07 10:02:55 [INFO] api-gw-01 request completed in 59 ms
+2026-12-07 10:03:01 [INFO] web-02 request completed in 92 ms
+2026-12-07 10:03:05 [INFO] db-prod-01 request completed in 28 ms
+2026-12-07 10:03:14 [INFO] web-02 health check ok
+2026-12-07 10:03:19 [INFO] api-gw-01 health check ok
+2026-12-07 10:03:24 [WARN] web-02 memory usage at 89%
+2026-12-07 10:03:26 [DEBUG] db-prod-01 cache hit ratio 67%
+2026-12-07 10:03:33 [WARN] web-01 memory usage at 51%
+2026-12-07 10:03:36 [INFO] api-gw-01 request completed in 22 ms
+2026-12-07 10:03:44 [INFO] web-02 health check ok
+2026-12-07 10:03:45 [INFO] web-02 request completed in 28 ms
+2026-12-07 10:03:50 [DEBUG] web-01 cache hit ratio 85%
+2026-12-07 10:03:56 [DEBUG] db-prod-01 cache hit ratio 47%
+2026-12-07 10:04:04 [INFO] db-prod-01 health check ok
+
+2026-12-07 10:04:08 [WARN] web-02 memory usage at 32%
+2026-12-07 10:04:10 [WARN] api-gw-01 memory usage at 74%
+2026-12-07 10:04:18 [WARN] web-01 memory usage at 32%
+2026-12-07 10:04:20 [WARN] api-gw-01 memory usage at 33%
+2026-12-07 10:04:26 [INFO] web-02 health check ok
+2026-12-07 10:04:33 [INFO] db-prod-01 health check ok
+2026-12-07 10:04:37 [WARN] web-02 memory usage at 29%
+2026-12-07 10:04:43 [INFO] web-01 request completed in 89 ms
+2026-12-07 10:04:45 [INFO] web-02 request completed in 41 ms
+2026-12-07 10:04:53 [WARN] db-prod-01 memory usage at 47%
+2026-12-07 10:04:58 [INFO] web-02 request completed in 68 ms
+2026-12-07 10:05:00 [WARN] api-gw-01 memory usage at 78%
+2026-12-07 10:05:00 [ERROR] web-01 upstream returned 502
+2026-12-07 10:05:07 [WARN] db-prod-01 memory usage at 39%
+2026-12-07 10:05:11 [DEBUG] web-02 cache hit ratio 27%
+2026-12-07 10:05:19 [INFO] api-gw-01 request completed in 27 ms
+2026-12-07 10:05:20 [WARN] web-02 memory usage at 27%
+2026-12-07 10:05:29 [INFO] web-02 request completed in 28 ms
+2026-12-07 10:05:34 [INFO] web-02 request completed in 71 ms
+2026-12-07 10:05:35 [INFO] web-01 health check ok
+2026-12-07 10:05:43 [DEBUG] api-gw-01 cache hit ratio 46%
+2026-12-07 10:05:47 [INFO] api-gw-01 health check ok
+2026-12-07 10:05:51 [DEBUG] db-prod-01 cache hit ratio 60%
+2026-12-07 10:05:55 [INFO] db-prod-01 request completed in 92 ms
+2026-12-07 10:06:00 [INFO] web-02 request completed in 84 ms
+2026-12-07 10:06:07 [INFO] api-gw-01 health check ok
+2026-12-07 10:06:11 [DEBUG] api-gw-01 cache hit ratio 40%
+2026-12-07 10:06:18 [DEBUG] web-01 cache hit ratio 90%
+2026-12-07 10:06:22 [INFO] web-02 request completed in 53 ms
+2026-12-07 10:06:25 [INFO] web-02 request completed in 54 ms
+2026-12-07 10:06:32 [INFO] api-gw-01 health check ok
+2026-12-07 10:06:37 [WARN] api-gw-01 memory usage at 26%
+2026-12-07 10:06:40 [WARN] api-gw-01 memory usage at 25%
+2026-12-07 10:06:45 [DEBUG] web-02 cache hit ratio 53%
+2026-12-07 10:06:51 [WARN] db-prod-01 memory usage at 91%
+2026-12-07 10:06:55 [INFO] web-01 request completed in 39 ms
+2026-12-07 10:07:04 [INFO] api-gw-01 request completed in 94 ms
+2026-12-07 10:07:09 [INFO] db-prod-01 health check ok
+2026-12-07 10:07:10 [DEBUG] api-gw-01 cache hit ratio 25%
+2026-13-45 99:99:99 [ERROR] bad-timestamp host oops
+2026-12-07 10:07:17 [INFO] web-02 health check ok
+2026-12-07 10:07:22 [WARN] web-02 memory usage at 50%
+2026-12-07 10:07:26 [INFO] db-prod-01 health check ok
+2026-12-07 10:07:31 [DEBUG] db-prod-01 cache hit ratio 51%
+2026-12-07 10:07:37 [INFO] web-01 health check ok
+2026-12-07 10:07:40 [WARN] web-02 memory usage at 45%
+2026-12-07 10:07:48 [DEBUG] api-gw-01 cache hit ratio 49%
+2026-12-07 10:07:51 [INFO] web-02 request completed in 71 ms
+2026-12-07 10:07:57 [DEBUG] web-01 cache hit ratio 55%
+2026-12-07 10:08:02 [WARN] api-gw-01 memory usage at 23%
+2026-12-07 10:08:05 [DEBUG] web-02 cache hit ratio 94%
+2026-12-07 10:08:12 [INFO] web-01 request completed in 75 ms
+2026-12-07 10:08:17 [DEBUG] db-prod-01 cache hit ratio 85%
+2026-12-07 10:08:20 [WARN] web-02 memory usage at 52%
+2026-12-07 10:08:25 [WARN] web-01 memory usage at 86%
+2026-12-07 10:08:34 [INFO] api-gw-01 health check ok
+2026-12-07 10:08:35 [DEBUG] api-gw-01 cache hit ratio 35%
+2026-12-07 10:08:42 [DEBUG] db-prod-01 cache hit ratio 61%
+2026-12-07 10:08:48 [DEBUG] web-02 cache hit ratio 44%
+2026-12-07 10:08:53 [WARN] web-02 memory usage at 92%
+2026-12-07 10:08:57 [WARN] web-01 memory usage at 58%
+2026-12-07 10:09:02 [INFO] db-prod-01 health check ok
+2026-12-07 10:09:09 [DEBUG] db-prod-01 cache hit ratio 76%
+2026-12-07 10:09:13 [INFO] db-prod-01 health check ok
+2026-12-07 10:09:15 [DEBUG] api-gw-01 cache hit ratio 31%
+2026-12-07 10:09:21 [DEBUG] web-02 cache hit ratio 45%
+2026-12-07 10:09:26 [INFO] web-01 request completed in 51 ms
+2026-12-07 10:09:33 [INFO] db-prod-01 request completed in 73 ms
+2026-12-07 10:09:39 [INFO] db-prod-01 health check ok
+2026-12-07 10:09:43 [INFO] web-02 health check ok
+2026-12-07 10:09:45 [WARN] web-02 memory usage at 42%
+2026-12-07 10:09:54 [WARN] web-01 memory usage at 91%
+2026-12-07 10:09:56 [INFO] db-prod-01 request completed in 37 ms
+2026-12-07 10:10:03 [DEBUG] db-prod-01 cache hit ratio 84%
+2026-12-07 10:10:08 [WARN] web-02 memory usage at 80%
+2026-12-07 10:10:13 [DEBUG] web-02 cache hit ratio 55%
+2026-12-07 10:10:19 [WARN] web-02 memory usage at 55%
+2026-12-07 10:10:23 [INFO] api-gw-01 request completed in 50 ms
+2026-12-07 10:10:27 [DEBUG] api-gw-01 cache hit ratio 89%
+2026-12-07 10:10:30 [INFO] web-02 health check ok
+2026-12-07 10:10:38 [INFO] web-02 health check ok
+2026-12-07 10:10:43 [WARN] api-gw-01 memory usage at 89%
+2026-12-07 10:10:48 [WARN] web-01 memory usage at 46%
+2026-12-07 10:10:53 [WARN] web-01 memory usage at 93%
+2026-12-07 10:10:58 [WARN] web-01 memory usage at 65%
+2026-12-07 10:11:02 [WARN] db-prod-01 memory usage at 88%
+2026-12-07 10:11:09 [INFO] db-prod-01 health check ok
+2026-12-07 10:11:12 [WARN] db-prod-01 memory usage at 23%
+2026-12-07 10:11:18 [DEBUG] db-prod-01 cache hit ratio 41%
+2026-12-07 10:11:23 [INFO] web-01 health check ok
+2026-12-07 10:11:29 [INFO] web-01 request completed in 74 ms
+2026-12-07 10:11:31 [WARN] web-02 memory usage at 26%
+2026-12-07 10:11:37 [WARN] api-gw-01 memory usage at 47%
+2026-12-07 10:11:43 [DEBUG] api-gw-01 cache hit ratio 68%
+2026-12-07 10:11:47 [WARN] api-gw-01 memory usage at 30%
+2026-12-07 10:11:53 [INFO] web-01 request completed in 64 ms
+2026-12-07 10:11:56 [INFO] web-01 request completed in 23 ms
+2026-12-07 10:12:01 [INFO] web-01 health check ok
+2026-12-07 10:12:06 [INFO] db-prod-01 health check ok
+2026-12-07 10:12:14 [INFO] db-prod-01 health check ok
+2026-12-07 10:12:17 [INFO] web-01 health check ok
+2026-12-07 10:12:22 [INFO] web-01 request completed in 59 ms
+2026-12-07 10:12:29 [WARN] db-prod-01 memory usage at 45%
+2026-12-07 10:12:30 [INFO] web-01 health check ok
+2026-12-07 10:12:39 [INFO] web-01 request completed in 64 ms
+2026-12-07 10:12:44 [WARN] api-gw-01 memory usage at 28%
+2026-12-07 10:12:49 [DEBUG] web-01 cache hit ratio 73%
+2026-12-07 10:12:53 [INFO] db-prod-01 request completed in 66 ms
+2026-12-07 10:12:58 [INFO] db-prod-01 health check ok
+2026-12-07 10:13:04 [DEBUG] db-prod-01 cache hit ratio 79%
+2026-12-07 10:13:08 [DEBUG] api-gw-01 cache hit ratio 51%
+2026-12-07 10:13:10 [DEBUG] db-prod-01 cache hit ratio 51%
+2026-12-07 10:13:18 [WARN] api-gw-01 memory usage at 23%
+2026-12-07 10:13:23 [DEBUG] web-02 cache hit ratio 82%
+2026-12-07 10:13:26 [DEBUG] api-gw-01 cache hit ratio 63%
+2026-12-07 10:13:32 [DEBUG] web-01 cache hit ratio 86%
+2026-12-07 10:13:36 [INFO] web-02 request completed in 72 ms
+2026-12-07 10:13:43 [INFO] db-prod-01 health check ok
+2026-12-07 10:13:48 [INFO] web-01 request completed in 57 ms
+2026-12-07 10:13:51 [WARN] web-02 memory usage at 59%
+2026-12-07 10:13:59 [DEBUG] db-prod-01 cache hit ratio 90%
+2026-12-07 10:14:04 [DEBUG] db-prod-01 cache hit ratio 90%
+2026-12-07 10:14:07 [DEBUG] db-prod-01 cache hit ratio 54%
+2026-12-07 10:14:12 [DEBUG] web-02 cache hit ratio 35%
+2026-12-07 10:14:16 [DEBUG] web-01 cache hit ratio 88%
+2026-12-07 10:14:21 [INFO] web-02 health check ok
+2026-12-07 10:14:27 [DEBUG] web-01 cache hit ratio 44%
+2026-12-07 10:14:32 [INFO] api-gw-01 health check ok
+2026-12-07 10:14:37 [INFO] web-02 request completed in 55 ms
+2026-12-07 10:14:40 [INFO] api-gw-01 request completed in 36 ms
+2026-12-07 10:14:48 [INFO] web-01 request completed in 93 ms
+2026-12-07 10:14:52 [WARN] db-prod-01 memory usage at 76%
+2026-12-07 10:14:57 [INFO] web-01 health check ok
+2026-12-07 10:15:00 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 1)
+2026-12-07 10:15:03 [INFO] web-01 request completed in 71 ms
+2026-12-07 10:15:08 [INFO] web-01 request completed in 39 ms
+2026-12-07 10:15:11 [DEBUG] web-01 cache hit ratio 51%
+2026-12-07 10:15:15 [WARN] web-02 memory usage at 86%
+2026-12-07 10:15:23 [WARN] db-prod-01 memory usage at 58%
+2026-12-07 10:15:25 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 2)
+2026-12-07 10:15:29 [WARN] api-gw-01 memory usage at 92%
+2026-12-07 10:15:34 [INFO] web-01 request completed in 46 ms
+2026-12-07 10:15:36 [DEBUG] web-01 cache hit ratio 40%
+2026-12-07 10:15:41 [INFO] web-01 health check ok
+2026-12-07 10:15:45 [WARN] db-prod-01 memory usage at 80%
+2026-12-07 10:15:50 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 3)
+2026-12-07 10:15:52 [INFO] web-02 request completed in 56 ms
+2026-12-07 10:15:57 [WARN] web-01 memory usage at 49%
+2026-12-07 10:16:02 [INFO] db-prod-01 health check ok
+2026-12-07 10:16:09 [INFO] web-02 health check ok
+2026-12-07 10:16:11 [INFO] web-01 request completed in 41 ms
+2026-12-07 10:16:15 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 4)
+2026-12-07 10:16:17 [DEBUG] db-prod-01 cache hit ratio 35%
+2026-12-07 10:16:23 [DEBUG] db-prod-01 cache hit ratio 54%
+2026-12-07 10:16:29 [WARN] db-prod-01 memory usage at 30%
+2026-12-07 10:16:34 [INFO] db-prod-01 request completed in 61 ms
+2026-12-07 10:16:39 [DEBUG] web-01 cache hit ratio 31%
+2026-12-07 10:16:40 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 5)
+2026-12-07 10:16:41 [INFO] api-gw-01 request completed in 93 ms
+2026-12-07 10:16:45 [INFO] db-prod-01 health check ok
+2026-12-07 10:16:53 [DEBUG] web-02 cache hit ratio 94%
+2026-12-07 10:16:58 [WARN] web-01 memory usage at 80%
+2026-12-07 10:17:02 [WARN] api-gw-01 memory usage at 61%
+2026-12-07 10:17:05 [INFO] api-gw-01 health check ok
+2026-12-07 10:17:05 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 6)
+2026-12-07 10:17:13 [DEBUG] db-prod-01 cache hit ratio 90%
+2026-12-07 10:17:15 [WARN] web-01 memory usage at 60%
+2026-12-07 10:17:22 [DEBUG] web-01 cache hit ratio 71%
+2026-12-07 10:17:29 [INFO] db-prod-01 request completed in 72 ms
+2026-12-07 10:17:30 [INFO] api-gw-01 health check ok
+2026-12-07 10:17:30 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 7)
+2026-12-07 10:17:38 [INFO] web-02 request completed in 54 ms
+2026-12-07 10:17:44 [INFO] api-gw-01 health check ok
+2026-12-07 10:17:48 [INFO] web-01 request completed in 50 ms
+2026-12-07 10:17:51 [DEBUG] web-01 cache hit ratio 90%
+2026-12-07 10:17:55 [ERROR] db-prod-01 connection timeout to payments-db after 30s (retry 8)
+2026-12-07 10:17:58 [INFO] web-02 request completed in 34 ms
+2026-12-07 10:18:03 [INFO] web-02 request completed in 83 ms
+2026-12-07 10:18:07 [DEBUG] db-prod-01 cache hit ratio 81%
+2026-12-07 10:18:13 [INFO] db-prod-01 health check ok
+2026-12-07 10:18:16 [WARN] web-02 memory usage at 85%
+2026-12-07 10:18:21 [INFO] api-gw-01 request completed in 73 ms
+2026-12-07 10:18:27 [DEBUG] web-01 cache hit ratio 56%
+2026-12-07 10:18:32 [WARN] web-02 memory usage at 77%
+2026-12-07 10:18:39 [WARN] api-gw-01 memory usage at 62%
+2026-12-07 10:18:44 [WARN] db-prod-01 memory usage at 61%
+2026-12-07 10:18:46 [INFO] db-prod-01 health check ok
+2026-12-07 10:18:53 [INFO] api-gw-01 request completed in 80 ms
+2026-12-07 10:18:58 [WARN] web-02 memory usage at 83%
+2026-12-07 10:19:00 [INFO] api-gw-01 health check ok
+2026-12-07 10:19:08 [INFO] db-prod-01 request completed in 21 ms
+2026-12-07 10:19:11 [WARN] web-02 memory usage at 29%
+2026-12-07 10:19:18 [DEBUG] api-gw-01 cache hit ratio 70%
+2026-12-07 10:19:20 [DEBUG] db-prod-01 cache hit ratio 60%
+2026-12-07 10:19:28 [INFO] web-01 request completed in 50 ms
+2026-12-07 10:19:32 [INFO] web-01 health check ok
+2026-12-07 10:19:35 [INFO] db-prod-01 request completed in 41 ms
+2026-12-07 10:19:42 [INFO] web-01 request completed in 61 ms
+2026-12-07 10:19:45 [DEBUG] api-gw-01 cache hit ratio 67%
+2026-12-07 10:19:53 [INFO] web-02 health check ok
+2026-12-07 10:19:58 [INFO] web-02 health check ok
+2026-12-07 10:20:00 [WARN] web-02 memory usage at 83%
+2026-12-07 10:20:09 [INFO] web-02 health check ok
+2026-12-07 10:20:12 [WARN] api-gw-01 memory usage at 21%
+2026-12-07 10:20:18 [DEBUG] web-02 cache hit ratio 29%
+2026-12-07 10:20:23 [DEBUG] api-gw-01 cache hit ratio 74%
+2026-12-07 10:20:27 [WARN] api-gw-01 memory usage at 45%
+2026-12-07 10:20:33 [WARN] web-01 memory usage at 50%
+2026-12-07 10:20:38 [DEBUG] api-gw-01 cache hit ratio 57%
+2026-12-07 10:20:40 [WARN] api-gw-01 memory usage at 21%
+2026-12-07 10:20:49 [INFO] db-prod-01 request completed in 56 ms
+2026-12-07 10:20:51 [DEBUG] web-02 cache hit ratio 44%
+2026-12-07 10:20:59 [DEBUG] web-02 cache hit ratio 32%
+2026-12-07 10:21:00 [DEBUG] db-prod-01 cache hit ratio 24%
+2026-12-07 10:21:09 [DEBUG] web-02 cache hit ratio 31%
+2026-12-07 10:21:12 [DEBUG] db-prod-01 cache hit ratio 42%
+2026-12-07 10:21:16 [INFO] api-gw-01 health check ok
+2026-12-07 10:21:24 [DEBUG] web-02 cache hit ratio 52%
+2026-12-07 10:21:28 [DEBUG] api-gw-01 cache hit ratio 34%
+2026-12-07 10:21:33 [INFO] web-02 request completed in 48 ms
+2026-12-07 10:21:38 [DEBUG] web-01 cache hit ratio 70%
+2026-12-07 10:21:40 [DEBUG] web-01 cache hit ratio 78%
+2026-12-07 10:21:47 [DEBUG] db-prod-01 cache hit ratio 67%
+2026-12-07 10:21:50 [INFO] db-prod-01 health check ok
+2026-12-07 10:21:59 [DEBUG] web-02 cache hit ratio 28%
+2026-12-07 10:22:00 [CRITICAL] web-02 disk usage 98% on /var/log
+2026-12-07 10:22:03 [DEBUG] db-prod-01 cache hit ratio 34%
+2026-12-07 10:22:06 [INFO] web-01 request completed in 58 ms
+2026-12-07 10:22:13 [INFO] web-01 request completed in 50 ms
+2026-12-07 10:22:19 [INFO] db-prod-01 health check ok
+2026-12-07 10:22:22 [WARN] web-02 memory usage at 73%
+2026-12-07 10:22:25 [WARN] db-prod-01 memory usage at 55%
+2026-12-07 10:22:30 [DEBUG] web-02 cache hit ratio 76%
+2026-12-07 10:22:38 [INFO] api-gw-01 health check ok
+2026-12-07 10:22:42 [DEBUG] web-01 cache hit ratio 70%
+2026-12-07 10:22:47 [INFO] web-01 health check ok
+2026-12-07 10:22:50 [INFO] web-01 health check ok
+2026-12-07 10:22:57 [INFO] web-02 health check ok
+2026-12-07 10:23:01 [INFO] web-02 request completed in 95 ms
+2026-12-07 10:23:06 [INFO] api-gw-01 health check ok
+2026-12-07 10:23:14 [INFO] api-gw-01 request completed in 38 ms
+2026-12-07 10:23:16 [DEBUG] web-02 cache hit ratio 34%
+2026-12-07 10:23:20 [INFO] web-01 health check ok
+2026-12-07 10:23:26 [DEBUG] web-01 cache hit ratio 42%
+2026-12-07 10:23:32 [INFO] web-02 request completed in 73 ms
+2026-12-07 10:23:39 [INFO] web-01 request completed in 80 ms
+2026-12-07 10:23:43 [DEBUG] web-01 cache hit ratio 77%
+2026-12-07 10:23:49 [INFO] web-01 health check ok
+2026-12-07 10:23:52 [WARN] web-01 memory usage at 27%
+2026-12-07 10:23:58 [WARN] db-prod-01 memory usage at 33%
+2026-12-07 10:24:03 [WARN] web-01 memory usage at 30%
+2026-12-07 10:24:07 [INFO] web-01 health check ok
+2026-12-07 10:24:12 [DEBUG] db-prod-01 cache hit ratio 87%
+2026-12-07 10:24:17 [WARN] db-prod-01 memory usage at 32%
+2026-12-07 10:24:20 [INFO] db-prod-01 health check ok
+2026-12-07 10:24:26 [WARN] api-gw-01 memory usage at 78%
+2026-12-07 10:24:33 [WARN] web-01 memory usage at 60%
+2026-12-07 10:24:38 [DEBUG] api-gw-01 cache hit ratio 67%
+2026-12-07 10:24:41 [WARN] web-01 memory usage at 31%
+2026-12-07 10:24:45 [INFO] db-prod-01 request completed in 32 ms
+2026-12-07 10:24:52 [INFO] web-01 health check ok
+2026-12-07 10:24:59 [DEBUG] web-01 cache hit ratio 72%
+2026-12-07 10:40:00 [ERROR] api-gw-01 TLS handshake failed
