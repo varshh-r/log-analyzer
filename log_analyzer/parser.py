@@ -30,7 +30,7 @@ def parse_line(line: str) -> LogEntry | None:
         return None
     try:
         ts = datetime.strptime(match["ts"], TS_FORMAT)
-    except ValueError:  # e.g. month 13
+    except ValueError:  # e.g. month 13 which doesnt exist
         return None
     return LogEntry(ts, match["level"], match["host"], match["msg"])
 
