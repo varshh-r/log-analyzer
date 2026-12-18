@@ -1,0 +1,18 @@
+================================================================
+LOG ANALYSIS REPORT
+================================================================
+Source file   : sample_logs/server.log
+Parsed lines  : 311 (malformed skipped: 2)
+Time range    : 2026-12-07 10:00:00 -> 2026-12-07 10:40:00
+Level counts  : CRITICAL=1, DEBUG=84, ERROR=10, INFO=144, WARN=72
+Overall status: CRITICAL
+
+--- Threshold breaches ---
+[!] db-prod-01: 8 errors within 5 min (window starting 2026-12-07 10:15:00)
+
+--- Repeated errors ---
+[x8] db-prod-01: connection timeout to payments-db after Ns (retry N)
+
+--- Critical events ---
+2026-12-07 10:22:00 web-02: disk usage 98% on /var/log
+================================================================
